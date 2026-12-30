@@ -1,3 +1,5 @@
+![Feliz Navidad](sky-navidad.svg)
+
 # Hi there! I'm Eduardo 👋
 
 Welcome to my GitHub! I'm a student passionate about coding, mobile app development, and cybersecurity. I'm constantly learning new technologies and exploring ways to create useful and secure applications. 🚀
